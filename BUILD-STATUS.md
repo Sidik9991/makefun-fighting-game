@@ -51,7 +51,10 @@
 ## Repo
 
 - https://github.com/Sidik9991/makefun-fighting-game (public)
-- Commit: (filled on push)
+- Commit: 3acceec404e3dd87a7945beacdee815a69c96844 (verified: git ls-remote
+  origin HEAD == local HEAD; GitHub About set and verified: homepage =
+  bounty page, topics makefun/fighting-game/game/javascript/canvas,
+  description mentions make.fun)
 - main.ts (repo root) — hand-in: copies game/ + screenshots/, writes
   dossier.json via vendor/makefun-game.ts (verified byte-identical to the
   kit's copy). README carries the 3 canonical badges; prompt.txt holds
